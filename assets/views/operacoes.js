@@ -1,11 +1,9 @@
 // Operações (cards) e escolha de loja.
-import { listar } from '../api.js?v=20261122a';
-import * as ui from '../ui.js?v=20261122a';
+import { listar } from '../api.js?v=20261122b';
+import * as ui from '../ui.js?v=20261122b';
 
 const OPERACOES = [
   { id: 'armazenados', nome: 'ARMAZENADOS E NÃO EXPOSTOS', desc: 'Controle do que está no depósito', ativa: true },
-  { id: 'inventarios', nome: 'INVENTÁRIOS', desc: 'Contagem de estoque', ativa: false },
-  { id: 'produtos', nome: 'PRODUTOS POR EAN', desc: 'Cadastro por código de barras', ativa: false },
 ];
 
 export async function operacoes(raiz, ctx) {
@@ -20,4 +18,3 @@ export async function operacoes(raiz, ctx) {
     <h2 class="titulo-pagina">Gerenciamento de Operações</h2>
     <div class="operacoes">${cards}</div>`;
 }
-

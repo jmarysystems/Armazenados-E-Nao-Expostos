@@ -1,14 +1,14 @@
 // Shell: login, layout com menu lateral e rotas.
-import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261122a';
-import { SISTEMA } from './config.js?v=20261122a';
-import * as ui from './ui.js?v=20261122a';
-import * as dashboard from './views/dashboard.js?v=20261122a';
-import * as operacoes from './views/operacoes.js?v=20261122a';
-import * as lojas from './views/lojas.js?v=20261122a';
-import * as cadastrar from './views/cadastrar.js?v=20261122a';
-import * as relatorios from './views/relatorios.js?v=20261122a';
-import * as produtos from './views/produtos.js?v=20261122a';
-import * as cadastros from './views/cadastros.js?v=20261122a';
+import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261122b';
+import { SISTEMA } from './config.js?v=20261122b';
+import * as ui from './ui.js?v=20261122b';
+import * as dashboard from './views/dashboard.js?v=20261122b';
+import * as operacoes from './views/operacoes.js?v=20261122b';
+import * as lojas from './views/lojas.js?v=20261122b';
+import * as cadastrar from './views/cadastrar.js?v=20261122b';
+import * as relatorios from './views/relatorios.js?v=20261122b';
+import * as produtos from './views/produtos.js?v=20261122b';
+import * as cadastros from './views/cadastros.js?v=20261122b';
 
 const app = document.getElementById('app');
 let perfil = null;

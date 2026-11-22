@@ -1,7 +1,7 @@
 // Tela da loja: colar as duas listas e gerar o relatório.
-import { listar, rpc } from '../api.js?v=20261122a';
-import * as ui from '../ui.js?v=20261122a';
-import { imprimirPeriodo } from './relatorios.js?v=20261122a';
+import { listar, rpc } from '../api.js?v=20261122b';
+import * as ui from '../ui.js?v=20261122b';
+import { imprimirPeriodo } from './relatorios.js?v=20261122b';
 
 const hojeISO = () => {
   const d = new Date();

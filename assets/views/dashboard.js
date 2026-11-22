@@ -1,6 +1,6 @@
 // Dashboard: totais gerais, por loja e por categoria.
-import { rpc } from '../api.js?v=20261122a';
-import * as ui from '../ui.js?v=20261122a';
+import { rpc } from '../api.js?v=20261122b';
+import * as ui from '../ui.js?v=20261122b';
 
 function barra(valor, maximo, cor = '') {
   const pct = maximo > 0 ? Math.max(2, Math.round((valor / maximo) * 100)) : 0;

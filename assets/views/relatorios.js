@@ -1,6 +1,6 @@
 // Relatórios: por dia, por período e por loja (holding) + impressão e envio.
-import { listar, rpc } from '../api.js?v=20261122a';
-import * as ui from '../ui.js?v=20261122a';
+import { listar, rpc } from '../api.js?v=20261122b';
+import * as ui from '../ui.js?v=20261122b';
 
 const hojeISO = () => {
   const d = new Date();
