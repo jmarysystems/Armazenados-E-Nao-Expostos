@@ -1,6 +1,6 @@
 // Escolha da loja.
-import { listar } from '../api.js?v=20261116i';
-import * as ui from '../ui.js?v=20261116i';
+import { listar } from '../api.js?v=20261122a';
+import * as ui from '../ui.js?v=20261122a';
 
 export async function lista(raiz, ctx) {
   ctx.setTitulo('Armazenados e Não Expostos');

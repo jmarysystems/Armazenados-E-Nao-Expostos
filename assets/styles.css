@@ -465,3 +465,10 @@ input[type="checkbox"], input[type="radio"] { width: auto; }
   .area-impressao table { width: 100%; border-collapse: collapse; font-size: 9pt; }
   .area-impressao th, .area-impressao td { border: 1px solid #555; padding: 4px 6px; }
 }
+
+/* campos com destaque permanente (mesma cor do foco) */
+textarea.campo-destaque,
+textarea.campo-destaque:focus {
+  border-color: var(--azul);
+  box-shadow: 0 0 0 2px rgba(31, 95, 169, .25);
+}

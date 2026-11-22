@@ -1,7 +1,7 @@
 // Tela da loja: colar as duas listas e gerar o relatório.
-import { listar, rpc } from '../api.js?v=20261116i';
-import * as ui from '../ui.js?v=20261116i';
-import { imprimirPeriodo } from './relatorios.js?v=20261116i';
+import { listar, rpc } from '../api.js?v=20261122a';
+import * as ui from '../ui.js?v=20261122a';
+import { imprimirPeriodo } from './relatorios.js?v=20261122a';
 
 const hojeISO = () => {
   const d = new Date();
@@ -31,9 +31,11 @@ export async function render(raiz, ctx, lojaId) {
       <h3 style="text-align:center">Preencha os Códigos nas listas</h3>
       <div class="grade grade-2">
         <label class="campo"><span>Armazenados e Não Expostos</span>
-          <textarea name="deposito" rows="10" placeholder="EAN ou SKU, um por linha"></textarea></label>
+          <textarea name="deposito" rows="10" class="campo-destaque"
+                    placeholder="EAN ou SKU, um por linha"></textarea></label>
         <label class="campo"><span>Listagem Total Auditada</span>
-          <textarea name="auditada" rows="10" placeholder="EAN ou SKU, um por linha"></textarea></label>
+          <textarea name="auditada" rows="10" class="campo-destaque"
+                    placeholder="EAN ou SKU, um por linha"></textarea></label>
       </div>
       <div class="linha-acoes" style="justify-content:center;margin-top:8px">
         <button type="button" class="botao-azul" id="verificar">Verificar</button>
