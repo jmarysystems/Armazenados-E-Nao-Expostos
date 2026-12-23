@@ -1,5 +1,5 @@
 // Shell: login, layout com menu lateral e rotas.
-import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261122b';
+import { sb, sair, sessao, meuPerfil, entrar, minhasPermissoes } from './api.js?v=20261223j';
 import { SISTEMA } from './config.js?v=20261122b';
 import * as ui from './ui.js?v=20261122b';
 import * as dashboard from './views/dashboard.js?v=20261122b';
